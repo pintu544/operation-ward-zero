@@ -94,7 +94,7 @@ export function DocsView() {
         </Block>
       </div>
       <p className="mt-3 text-xs text-slate-500">
-        Built for Operation Ward Zero (Wooble Software Pvt Ltd, Unstop) — Team Tech Bro, leader Pintu Kumar. All
+        Built for Operation Ward Zero (Wooble Software Pvt Ltd, Unstop) — Team Tech Bro, leader the maintainer. All
         patient data in this app is synthetic and generated in your browser.
       </p>
     </div>

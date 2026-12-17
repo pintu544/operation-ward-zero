@@ -1,7 +1,7 @@
 # WardZero — SPEC
 
 ## Event
-Operation Ward Zero (Wooble Software Pvt Ltd, Unstop). Team: Tech Bro. Leader: Pintu Kumar.
+Operation Ward Zero (Wooble Software Pvt Ltd, Unstop). Team: Tech Bro. Leader: the maintainer.
 Deadline: 9 Nov 2026, 11:03 PM IST. Submission: one project link (the live app URL).
 
 ## Problem (brief, verbatim core)

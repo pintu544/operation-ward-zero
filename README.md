@@ -7,7 +7,7 @@ that functions like a smart hospital ward.
 - **Demo video (~3 min):** https://operation-ward-zero.vercel.app/demo.mp4
   (also linked in the app under **Docs**)
 - **Built for:** Operation Ward Zero — Wooble Software Pvt Ltd (Unstop)
-- **Team:** Tech Bro · Leader: Pintu Kumar
+- **Team:** Tech Bro · Leader: the maintainer
 
 > **Honesty note:** everything in this project runs on **synthetic data**. The patient,
 > vitals and caregivers are fictional and generated in the browser. The risk engine is
